@@ -1,0 +1,25 @@
+{
+  "orders": {
+    "ORD12345": {
+      "status": "Shipped",
+      "eta": "2025-02-18",
+      "items": ["Wireless Mouse", "Keyboard Cover"],
+      "total": 2499,
+      "currency": "INR"
+    },
+    "ORD98765": {
+      "status": "Processing",
+      "eta": "2025-02-22",
+      "items": ["USB-C Hub"],
+      "total": 1299,
+      "currency": "INR"
+    },
+    "ORD55555": {
+      "status": "Delivered",
+      "eta": "2025-02-10",
+      "items": ["Laptop Stand"],
+      "total": 1899,
+      "currency": "INR"
+    }
+  }
+}
